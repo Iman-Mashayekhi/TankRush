@@ -1,0 +1,67 @@
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# =========================
+# Node.js / Next.js
+# =========================
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Package manager logs
+*.log
+
+# =========================
+# Go
+# =========================
+/backend/vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace files (uncomment if generated locally)
+# go.work
+# go.work.sum
+
+# =========================
+# IDEs and editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Operating systems
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+.cache/
+*.tmp
+*.tar
