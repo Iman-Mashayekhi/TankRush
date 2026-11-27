@@ -82,10 +82,6 @@ Ideas, bug reports, and contributions are welcome!
 
 Feel free to open an issue or submit a pull request.
 
-## 📄 License
-
-Choose an open-source license for your project and add the corresponding `LICENSE` file.
-
 ---
 
 **Ready to roll? The arena is waiting. 🚀**
